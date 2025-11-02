@@ -1,0 +1,14 @@
+E:\Ultimate-design-patterns-Challenge\Ultimate-design-patterns-Challenge\obj\Debug\net10.0\Ultimate-design-patterns-Challenge.GeneratedMSBuildEditorConfig.editorconfig
+E:\Ultimate-design-patterns-Challenge\Ultimate-design-patterns-Challenge\obj\Debug\net10.0\Ultimate-design-patterns-Challenge.AssemblyInfoInputs.cache
+E:\Ultimate-design-patterns-Challenge\Ultimate-design-patterns-Challenge\obj\Debug\net10.0\Ultimate-design-patterns-Challenge.AssemblyInfo.cs
+E:\Ultimate-design-patterns-Challenge\Ultimate-design-patterns-Challenge\obj\Debug\net10.0\Ultimate-design-patterns-Challenge.csproj.CoreCompileInputs.cache
+E:\Ultimate-design-patterns-Challenge\Ultimate-design-patterns-Challenge\bin\Debug\net10.0\Ultimate-design-patterns-Challenge.exe
+E:\Ultimate-design-patterns-Challenge\Ultimate-design-patterns-Challenge\bin\Debug\net10.0\Ultimate-design-patterns-Challenge.deps.json
+E:\Ultimate-design-patterns-Challenge\Ultimate-design-patterns-Challenge\bin\Debug\net10.0\Ultimate-design-patterns-Challenge.runtimeconfig.json
+E:\Ultimate-design-patterns-Challenge\Ultimate-design-patterns-Challenge\bin\Debug\net10.0\Ultimate-design-patterns-Challenge.dll
+E:\Ultimate-design-patterns-Challenge\Ultimate-design-patterns-Challenge\bin\Debug\net10.0\Ultimate-design-patterns-Challenge.pdb
+E:\Ultimate-design-patterns-Challenge\Ultimate-design-patterns-Challenge\obj\Debug\net10.0\Ultimate-design-patterns-Challenge.dll
+E:\Ultimate-design-patterns-Challenge\Ultimate-design-patterns-Challenge\obj\Debug\net10.0\refint\Ultimate-design-patterns-Challenge.dll
+E:\Ultimate-design-patterns-Challenge\Ultimate-design-patterns-Challenge\obj\Debug\net10.0\Ultimate-design-patterns-Challenge.pdb
+E:\Ultimate-design-patterns-Challenge\Ultimate-design-patterns-Challenge\obj\Debug\net10.0\Ultimate-design-patterns-Challenge.genruntimeconfig.cache
+E:\Ultimate-design-patterns-Challenge\Ultimate-design-patterns-Challenge\obj\Debug\net10.0\ref\Ultimate-design-patterns-Challenge.dll
